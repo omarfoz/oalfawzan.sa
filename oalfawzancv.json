@@ -38,7 +38,7 @@
     "hidden": false,
     "keepTogether": true,
     "startOnNewPage": false,
-    "content": "<p>Cloud Technical Lead with 8+ years of experience helping customers move to the cloud and get the most value from it. I work across pre-sales, solution design, delivery, and cloud product management, from writing proposals and running workshops to executing migrations and managing cloud products and services.</p><p>My experience covers cloud architecture, adoption, governance, security, and cross-functional collaboration across infrastructure, applications, databases, networking, security, and operations teams. I focus on aligning cloud solutions with business requirements while ensuring scalability, security, operational efficiency, and long-term value.</p><p>I also have hands-on experience with containers, AI, automation, and cloud infrastructure, along with strong knowledge of CCoE principles, cloud governance frameworks, operating models, standards, and enterprise cloud adoption.</p>"
+    "content": "<p>Cloud Technical Lead with 8+ years of experience helping customers move to the cloud and get the most value from it. I work across pre-sales, solution design, delivery, and cloud product management, from writing proposals and running workshops to executing migrations and managing cloud products and services.</p><p>My experience covers cloud architecture, adoption, governance, security, and cross-functional collaboration across infrastructure, applications, databases, networking, security, and operations teams. I focus on aligning cloud solutions with business requirements while ensuring scalability, security, operational efficiency, and long-term value. My experience also includes service performance monitoring and reporting.</p><p>I also have hands-on experience with containers, AI, automation, and cloud infrastructure, along with strong knowledge of CCoE principles, cloud governance frameworks, operating models, standards, and enterprise cloud adoption.</p>"
   },
   "sections": {
     "profiles": {
@@ -70,7 +70,7 @@
             "label": "",
             "inlineLink": false
           },
-          "description": "<ul><li><p>Led the migration of 15,000 email users and 400+ virtual machines from on-premises to the cloud, including system re-architecture and the application of security and governance standards throughout.</p></li><li><p>Designed and delivered a secure cloud file-sharing platform built to serve 15,000 users reliably.</p></li><li><p>Owned cloud delivery end to end - from infrastructure setup to customer handover - covering migrations, professional services, and managed services.</p></li><li><p>Owned RFP responses, writing tailored proposals, defining project scope, and creating detailed Bills of Quantities (BoQs) for cloud, professional services, and managed services.</p></li><li><p>Led customer discovery meetings, solution design, and technical workshops to align needs with the right cloud solutions.</p></li><li><p>Assessed customer AI use cases and their feasibility on cloud platforms to support AI pre-sales.</p></li></ul>",
+          "description": "<ul><li><p>Led the migration of 15,000 email users and 400+ virtual machines from on-premises to the cloud, including system re-architecture and the application of security and governance standards throughout.</p></li><li><p>Designed and delivered a secure cloud file-sharing platform for 15,000 users, working with the vendor on best practices, service testing, and operational readiness.</p></li><li><p>Owned cloud delivery end to end - from infrastructure setup and testing to documentation and customer handover - covering migrations, professional services, and managed services.</p></li><li><p>Owned RFP responses, writing tailored proposals, defining project scope, and creating detailed Bills of Quantities (BoQs) for cloud, professional services, and managed services.</p></li><li><p>Led customer discovery meetings, solution design, and technical workshops to align needs with the right cloud solutions.</p></li><li><p>Assessed customer AI use cases and their feasibility on cloud platforms to support AI pre-sales.</p></li></ul>",
           "roles": []
         },
         {
@@ -100,7 +100,7 @@
             "label": "",
             "inlineLink": false
           },
-          "description": "<ul><li><p>Built and launched a Disaster Recovery as a Service (DRaaS) product on the stc cloud platform, taking it from initial concept all the way to market launch.</p></li><li><p>Managed a portfolio of cloud products - Virtual Data Center, Co-Location, and FWaaS - covering vendor management, customer billing, revenue tracking, business case development, budget requests, service performance, and customer satisfaction.</p></li><li><p>Equipped the sales team with technical knowledge and insights, and improved products based on customer feedback and market trends.</p></li></ul>",
+          "description": "<ul><li><p>Built and launched a Disaster Recovery as a Service (DRaaS) product on the stc cloud platform, taking it from initial concept all the way to market launch.</p></li><li><p>Managed a portfolio of cloud products - Virtual Data Center, Co-Location, and FWaaS - covering service performance monitoring, customer satisfaction, vendor management, customer billing, revenue tracking, business case development, and budget requests.</p></li><li><p>Equipped the sales team with technical knowledge and insights, and improved products based on customer feedback and market trends.</p></li></ul>",
           "roles": []
         },
         {
@@ -115,7 +115,7 @@
             "label": "",
             "inlineLink": false
           },
-          "description": "<ul><li><p>Analyzed competitors and market trends to position cloud and IoT products more effectively.</p></li><li><p>Tracked product performance and proposed improvements to support adoption and service quality.</p></li><li><p>Built forecasts, pipeline reports, and data analysis to support business decisions.</p></li><li><p>Managed cloud service partners within the stc marketplace to grow the partner ecosystem.</p></li><li><p>Organized 35+ meetups and webinars for the Cloud and IoT portfolio, building community and raising product awareness.</p></li></ul>",
+          "description": "<ul><li><p>Analyzed competitors and market trends to position cloud and IoT products more effectively.</p></li><li><p>Tracked product performance and proposed improvements to support adoption and service quality.</p></li><li><p>Prepared forecasts and pipeline reports, and analyzed performance data to support business decisions.</p></li><li><p>Managed cloud service partners within the stc marketplace to grow the partner ecosystem.</p></li><li><p>Organized 35+ meetups and webinars for the Cloud and IoT portfolio, building community and raising product awareness.</p></li></ul>",
           "roles": []
         }
       ]
@@ -220,7 +220,8 @@
             "Partner Ecosystem",
             "Cost Management",
             "Agile",
-            "Digital Transformation"
+            "Digital Transformation",
+            "Performance Reporting & Analysis"
           ]
         },
         {
@@ -238,7 +239,10 @@
             "Security & Governance Standards",
             "Vendor Management",
             "Cloud Governance",
-            "IT Service Management (ITIL)"
+            "IT Service Management (ITIL)",
+            "Service Testing & Operational Readiness",
+            "Service Performance Monitoring",
+            "SLA & Escalation Processes"
           ]
         },
         {
